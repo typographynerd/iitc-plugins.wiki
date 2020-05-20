@@ -25,10 +25,11 @@ Click on **POI Webhook Settings** to bring up the configuration dialog box.
 
 ### Configuration Options
 1. If needed, change prefix used for your bot commands.
-2. Paste in the webhook URL for your bot channel. Check out this [page](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks?page=1) if you need help making a webhook URL for your bot command channel.
+2. Paste in the webhook URL for your bot channel. Check out this [page](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks?page=1) if you need help making a webhook URL for your bot command channel. *Note that webhooks will only work for the PokeNav bot.* 
 3. Customize the bot name/avatar, if desired.
+4. Select the bot that you are using.
 
-![POI Webhook Configuration](https://i.imgur.com/K8s4PGi.png)
+![POI Webhook Configuration](https://i.imgur.com/Vatkng2.png)
 
 
 ## Using the Plug-in
